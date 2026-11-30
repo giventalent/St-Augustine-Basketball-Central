@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "updated": "2026-11-22T17:00:00-05:00",
+  "newsletters": [
+    {
+      "id": "2026-11-21-st-gregory-olph",
+      "slug": "2026-11-21-st-gregory-olph",
+      "date": "2026-11-21",
+      "dateLabel": "November 21\u201322, 2026",
+      "season": "2026\u201327",
+      "opponent": "St. Gregory & OLPH St. Catherine",
+      "score": "Scores not recorded",
+      "title": "Big Smiles on Game Day",
+      "summary": "Third grade girls brought teamwork, effort, and sportsmanship to a two-game weekend.",
+      "featuredImage": "newsletters/2026-11-21-st-gregory-olph/featured.jpg",
+      "path": "newsletters/2026-11-21-st-gregory-olph/index.html",
+      "dataPath": "newsletters/2026-11-21-st-gregory-olph/newsletter.json",
+      "lastUpdated": "2026-11-22T17:00:00-05:00"
+    }
+  ]
+}
